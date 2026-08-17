@@ -21,7 +21,7 @@
             echo "Your email address is: $email<br>";
         }
     }
-    echo "<br>"
+    echo "<br>";
     ?>
     <!-- first part of the form -->
     <form method="POST" action="<?php echo $_SERVER['PHP_SELF']; ?>">
