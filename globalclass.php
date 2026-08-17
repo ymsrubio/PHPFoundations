@@ -1,0 +1,1 @@
+<!-- global variable inside the class -->

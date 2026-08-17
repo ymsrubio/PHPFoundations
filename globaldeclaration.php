@@ -1,0 +1,1 @@
+<!-- global declaration inside and outside the class -->
